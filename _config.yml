@@ -1,8 +1,19 @@
 # Site
 name: "soragui"
 title: "soragui"
-description: ""
+description: "个人博客，写编程、学习和思考。内容包括周记、AI 智能体实践和 Flutter 笔记。"
+url: "https://soragui.com"
+lang: "zh-CN"
 logo: 'assets/images/avator.ico'
+author:
+  name: soragui
+twitter:
+  username: ziwo520
+  card: summary
+social:
+  name: soragui
+  links:
+    - https://github.com/soragui
 favicon: 'assets/images/avator.ico'
 baseurl: ''
 google_analytics: 'G-NHCB0068DQ'
@@ -41,16 +52,11 @@ cates:
     description: Flutter学习总结 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-archives
-    
-# Pagination 
-paginate: 12
-paginate_path: /page:num/
-    
+
 # Other
 markdown: kramdown
 
