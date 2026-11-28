@@ -34,11 +34,6 @@ cates:
     permalink: /catedaily
     image: assets/images/weeknote.jpg
     description: 每周学习收获总结
-  css:
-    name: 前端笔记
-    permalink: /catecss
-    image: assets/images/csscover.png
-    description: 记录学习前端知识-CSS HTML React的心路历程
   flutter:
     name: Flutter
     permalink: /cateflutter
