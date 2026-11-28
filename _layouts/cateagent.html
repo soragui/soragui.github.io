@@ -1,0 +1,27 @@
+---
+title: "AI智能体实战和总结"
+layout: default
+permalink: "/cateagent.html"
+---
+
+<!--
+ AI 智能体实战和总结
+ -->
+
+<div class="row listrecent">
+
+{% for category in site.categories %}
+{% if 'agent' == category[0] %}
+    {% assign pages_list = category[1] %}
+    {% for post in pages_list %}
+        {% if post.title != null %}
+        {% if group == null or group == post.group %}
+            {% include postbox.html %}
+        {% endif %}
+        {% endif %}
+    {% endfor %}
+    {% assign pages_list = nil %}
+    {% assign group = nil %}
+{% endif %}
+{% endfor %}
+</div>

@@ -24,6 +24,11 @@ authors:
 
 # Categories
 cates:
+  agent:
+    name: AI智能体实战和总结
+    permalink: /cateagent
+    image: assets/images/agentcover.png
+    description: AI 智能体的实战记录与总结
   daily:
     name: Week Notes
     permalink: /catedaily
