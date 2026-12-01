@@ -8,8 +8,6 @@ date: 2026-11-27 19:37:33 +0800
 image: assets/images/agent/cc-switch/cover.png
 ---
 
-![封面：CC Switch 和 Magpie 怎么选](/assets/images/agent/cc-switch/cover.png)
-
 最近用智能体写代码，已经不是「装一个 Claude Code 就够了」的阶段。
 
 手上往往同时有 Claude Code、Codex、OpenCode，甚至 Hermes、Pi。但是我只有一个订阅，想把所有 Agent的请求都从这个订阅里面走；一旦你想「这个 Agent 临时换模型」「那个订阅额度用完自动切下一个」，配置文件就开始互相打架。

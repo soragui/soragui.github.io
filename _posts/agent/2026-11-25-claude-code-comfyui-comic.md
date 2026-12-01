@@ -10,8 +10,6 @@ image: assets/images/agent/comfyui/cover_2024.png
 
 > 本文封面图不是设计师画的，也不是我在 ComfyUI 网页里手动点的——它是 Claude Code 写好提示词、调参数、排队提交，直接驱动本地 ComfyUI 生成的。全程我只需要说一句："帮我画一张体现 Claude Code 和 ComfyUI 关系的封面。"
 
-![封面](/assets/images/agent/comfyui/cover_2024.png)
-
 ## 一、为什么要让 Claude Code 连上 ComfyUI
 
 先看两边的能力边界：

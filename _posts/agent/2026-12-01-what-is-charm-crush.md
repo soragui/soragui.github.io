@@ -7,7 +7,6 @@ categories: agent
 date: 2026-12-01 16:08:26 +0800
 image: assets/images/agent/crush/cover.png
 ---
-![封面：认识 Crush](/assets/images/agent/crush/cover.png)
 
 最近还是在围着 AI 智能体转。Claude Code、Codex、Pi 这些我都碰过一点。后来又冒出来一个名字叫 Crush，仓库在 [charmbracelet/crush](https://github.com/charmbracelet/crush)，文档在 [crush.charm.land](https://crush.charm.land/)。
 
