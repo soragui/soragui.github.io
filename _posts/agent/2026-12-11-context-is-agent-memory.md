@@ -8,8 +8,6 @@ date: 2026-12-11 07:08:41 +0800
 image: assets/images/agent/context-is-agent-memory/context-window.png
 ---
 
-![一次会话的上下文窗口，148K / 256K，缓存命中 98.65%](/assets/images/agent/context-is-agent-memory/context-window.png)
-
 最近一次会话的上下文面板停在 148K / 256K，状态写着健康。已用 58%，旁边估还能再容纳大约 57 个请求，提示词缓存命中 98.65%。角落是 Claude Code，模型那一栏写着 grok/grok-4.7。这是请求进行中的实时数，这一轮结束还会变。
 
 我把色块对了一遍。会话内容 22.2K，技能 35.4K，读进来的文件 35.2K。我这次说出去的话，在已用的 148K 里排在技能和文件后面。

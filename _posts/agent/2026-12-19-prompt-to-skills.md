@@ -8,8 +8,6 @@ date: 2026-12-19 09:49:52 +0800
 image: assets/images/agent/prompt-to-skills/cover.png
 ---
 
-![封面：从 Prompt 到 Skills](/assets/images/agent/prompt-to-skills/cover.png)
-
 ## 一、为什么我开始关注 Skills？
 
 最近一段时间，我越来越习惯使用 AI 编程助手来完成日常开发工作。

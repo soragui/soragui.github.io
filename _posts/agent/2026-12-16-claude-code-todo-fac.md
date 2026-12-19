@@ -12,8 +12,6 @@ image: assets/images/agent/todo-fac/01-scene-cover.jpg
 
 先把结论说清楚。页面不复杂。复杂的是怎么把这点活拆开，让人只看小改动，而不是看完一整站再决定留不留。
 
-![一个任务页，旁边三个角色](/assets/images/agent/todo-fac/01-scene-cover.jpg)
-
 ## 这个页面实际有什么
 
 功能就这些：

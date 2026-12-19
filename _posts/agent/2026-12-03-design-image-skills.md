@@ -8,8 +8,6 @@ date: 2026-12-03 14:15:18 +0800
 image: assets/images/agent/design-image-skills/cover.png
 ---
 
-![封面：出图 skill 怎么设计](/assets/images/agent/design-image-skills/cover.png)
-
 最近给公众号配图，我一直在用 baoyu 那套技能。封面一个技能，文内配图又一个，真正调模型的又是另一个。一开始我觉得技能太多，后来才看懂：它们不是在抢着画画，是在把「画什么」和「谁来画」拆开。
 
 这篇写给也在做智能体、做 skill 的人。不是教程清单，是我把 baoyu 拆开看过之后，再对照网上几套做法，觉得值得留下的几条。

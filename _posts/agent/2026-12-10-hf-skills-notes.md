@@ -22,8 +22,6 @@ image: assets/images/agent/hf-skills-notes/01-scene-three-gaps.png
 
 我原先觉得，任务长一点，模型应该更能发挥。读完才觉得相反。缺的那点背景会连着错，而且每一处都像是它「已经做了」。
 
-![登录没配上，文件形状不对，包传上去了说明却是空的](/assets/images/agent/hf-skills-notes/01-scene-three-gaps.png)
-
 1. 它知道要登录。报错让你去设 `HF_TOKEN`。它不知道你这台电脑上这个变量放在哪。
 2. 你的文件是 `.npy`。那边认的是 parquet、csv、arrow。它不会帮你转，就停在「格式不对」。
 3. 最坑的是第三下。模型传上去了，页面写着成功。README、模型卡片、许可证、一段别人能抄的用法，都没有。我要是只看那句成功，会以为做完了。

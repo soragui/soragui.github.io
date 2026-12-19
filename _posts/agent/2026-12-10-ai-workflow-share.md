@@ -8,8 +8,6 @@ date: 2026-12-10 07:17:27 +0800
 image: assets/images/agent/ai-workflow-share/cover.png
 ---
 
-![封面：AI工作流分享](/assets/images/agent/ai-workflow-share/cover.png)
-
 先把结论说清楚。
 
 这几套东西不换模型。它们是一组 `SKILL.md`，把资深工程师平时怎么做的事写成步骤：把需求问清楚，写规格，用测试驱动实现，做代码审查，做安全审计，审设计文档。代理能读系统提示，或者能读 skills 目录，就可以把这些步骤装进去。流程本身公开，我看到的许可证多是 MIT，也有 Apache 2.0。真正烧的是你自己的模型额度。

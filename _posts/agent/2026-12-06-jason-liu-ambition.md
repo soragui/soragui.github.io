@@ -8,8 +8,6 @@ date: 2026-12-06 23:30:40 +0800
 image: assets/images/agent/jason-liu-ambition/cover.png
 ---
 
-![封面](/assets/images/agent/jason-liu-ambition/cover.png)
-
 先把我听完的感觉说清楚。
 
 这场大约 19 分钟。视频在这里：[Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI](https://www.youtube.com/watch?v=bFcob2p6u3A)。频道是 AI Engineer，页面上标的日期是 2026 年 11 月 26 日。讲的人是 Jason Liu，在 OpenAI 做开发者体验。他说自己今年 3 月加入，那时候 Codex 应用刚出来没几天。后来个人应用、站点、安全、语音、让电脑自己去操作软件，这些都接上来了。他自己的感觉是，事情从「让写代码的人用着顺」变成了「让谁都能拿来做东西」。

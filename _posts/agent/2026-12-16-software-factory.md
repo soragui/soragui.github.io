@@ -8,8 +8,6 @@ date: 2026-12-16 19:10:56 +0800
 image: assets/images/agent/software-factory/cover.png
 ---
 
-![封面：软件工厂](/assets/images/agent/software-factory/cover.png)
-
 过去一年，AI 编程工具的发展速度远超很多人的预期。
 
 从 GitHub Copilot 到 Claude Code，再到各种 AI Agent，软件开发正在经历一场深刻的变化。以前，我们需要亲自编写每一行代码；现在，Agent 已经能够理解需求、编写代码、运行测试、修复 Bug，甚至独立完成一个完整的功能。

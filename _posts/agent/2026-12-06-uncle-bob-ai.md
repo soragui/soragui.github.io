@@ -8,8 +8,6 @@ date: 2026-12-06 12:01:34 +0800
 image: assets/images/agent/uncle-bob-ai/cover.png
 ---
 
-![封面：基础还在](/assets/images/agent/uncle-bob-ai/cover.png)
-
 这场我是奔着流程去的。
 
 视频在这里：[LIVE: Uncle Bob on Software Fundamentals in the Age of AI](https://www.youtube.com/watch?v=zcLPGC-tvgk)。2026 年 8 月 19 日，Matt Pocock 直播连线 Robert C. Martin，也就是写《Clean Code》的 Uncle Bob。大约 56 分钟。下面这些都是他当场说的，数字也是他给的。我没有按他那套跑过一遍。
