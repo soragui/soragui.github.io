@@ -1,0 +1,35 @@
+<!-- begin project -->
+{% assign href = project.url %}
+{% if project.url contains "://" %}
+{% assign external = true %}
+{% else %}
+{% assign href = site.baseurl | append: project.url %}
+{% assign external = false %}
+{% endif %}
+
+<div class="col-lg-4 col-md-6 mb-30px card-group">
+    <div class="card h-100">
+        <div class="maxthumb">
+            <a href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>
+                {% if project.cover %}
+
+                    {% if site.lazyimages == "enabled" %}
+                        <img class="img-fluid lazyimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAACCAQAAAA3fa6RAAAADklEQVR42mNkAANGCAUAACMAA2w/AMgAAAAASUVORK5CYII=" data-src="{% if project.cover contains "://" %}{{ project.cover }}{% else %}{{ site.baseurl }}/{{ project.cover }}{% endif %}" alt="{{ project.title }}">
+                    {% else %}
+                        <img class="img-fluid" src="{% if project.cover contains "://" %}{{ project.cover }}{% else %}{{ site.baseurl }}/{{ project.cover }}{% endif %}" alt="{{ project.title }}">
+                    {% endif %}
+
+                {% endif %}
+            </a>
+        </div>
+
+        <div class="card-body">
+            <h2 class="card-title">
+                <a class="text-dark" href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>{{ project.title }}</a>
+            </h2>
+            <h4 class="card-text">{{ project.description }}</h4>
+        </div>
+
+    </div>
+</div>
+<!-- end project -->

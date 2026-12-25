@@ -1,0 +1,6 @@
+# 项目列表。cover 支持本地路径（assets/images/...）或远程 URL。
+# url 支持外部链接（https://...，新窗口打开）或站内相对路径（如 /title/）。
+- title: 诗词世界
+  description: 独立的中国诗词歌赋文库，收录上万首诗、词、曲、文言文原文，支持按朝代、作者、类型与关键词检索，并附译文、注释、创作背景与赏析。
+  cover: https://shicishijie.org/book.png
+  url: https://shicishijie.org/
