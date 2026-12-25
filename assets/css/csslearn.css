@@ -226,11 +226,14 @@
     right: 1.25rem;
     bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
     z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     width: 44px;
     height: 44px;
     padding: 0;
     border: 1px solid rgba(0, 171, 107, 0.45);
-    border-radius: 999px;
+    border-radius: 50%;
     background: rgba(255, 255, 255, 0.94);
     color: #038252;
     box-shadow: 0 10px 28px rgba(17, 24, 20, 0.12);

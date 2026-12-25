@@ -69,6 +69,14 @@
         <!-- Begin Menu -->
 
             <ul class="navbar-nav ml-auto">
+
+                {% if page.url == "/about" or page.url == "/about/" %}
+                <li class="nav-item active">
+                {% else %}
+                <li class="nav-item">
+                {% endif %}
+                    <a class="nav-link" href="{{ site.baseurl }}/about">关于</a>
+                </li>
 <!-- 
                 {% if page.url == "/" %}
                 <li class="nav-item active">
@@ -210,6 +218,12 @@
 
 </div> <!-- /.site-content -->
 
+<button type="button" class="scroll-top" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+        <path d="M6 14.5 12 8.5l6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</button>
+
 <!-- Scripts
 ================================================== -->
 
@@ -229,8 +243,8 @@
 
 {% if page.layout == 'post' %}
 <script id="dsq-count-scr" src="//{{site.disqus}}.disqus.com/count.js"></script>
-<script src="{{ site.baseurl }}/assets/js/scroll-top.js"></script>
 {% endif %}
+<script src="{{ site.baseurl }}/assets/js/scroll-top.js"></script>
 
 </body>
 </html>

@@ -21,4 +21,6 @@ end
 
 gem "webrick", "~> 1.7"
 
+gem "bigdecimal"
+
 gem "kramdown-syntax-coderay", "~> 1.0"

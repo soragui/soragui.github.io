@@ -48,6 +48,29 @@ description: 个人博客，写编程、学习和思考。内容包括周记、A
 
 </section>
 
+<section class="recent-posts">
+
+    <div class="section-title">
+        <h2><span>其他文章</span></h2>
+    </div>
+
+    <div class="row listrecent">
+
+        {% for post in site.posts %}
+            {% assign rel = post.path | replace: "\\", "/" %}
+            {% assign parts = rel | split: "/" %}
+            {% assign parent_i = parts.size | minus: 2 %}
+            {% if parts[parent_i] == "_posts" %}
+                {% if post.title != null %}
+                    {% include postbox.html %}
+                {% endif %}
+            {% endif %}
+        {% endfor %}
+
+    </div>
+
+</section>
+
 <!-- Pagination
 ================================================== 
 <div class="bottompagination">
