@@ -1,5 +1,10 @@
 # 项目列表。cover 支持本地路径（assets/images/...）或远程 URL。
 # url 支持外部链接（https://...，新窗口打开）或站内相对路径（如 /title/）。
+- title: 翻译项目
+  description: 把优秀的英文技术内容做成中文阅读版 / 中英对照网页，可在站内在线阅读。目前收录「构建高效的 AI 智能体」「构建 Claude 技能完全指南」两本，后续持续增加。
+  cover: assets/images/projects/translation/cover.png
+  url: /translation/
+
 - title: 诗词世界
   description: 独立的中国古典诗词文库，收录 11912 首诗、词、曲、文言文，支持按朝代、作者、类型与关键词检索，附译文、注释、创作背景与赏析。
   cover: assets/images/projects/shicishijie/cover.png

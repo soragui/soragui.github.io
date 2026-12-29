@@ -1,0 +1,12 @@
+# 翻译项目 — 收录的翻译 / 阅读版网页。
+# 新增翻译网页：把网站文件夹放进 translation/ 目录，然后在这里加一行即可。
+# 字段和 projects.yml 一致：cover 用站内路径，url 用站内相对路径（如 /translation/<slug>/）。
+- title: 构建高效的 AI 智能体
+  description: 《Building Effective AI Agents》中文阅读版，讲 AI 智能体的架构模式与实施框架，可连续阅读、按章跳转、全文搜索。
+  cover: translation/building-effective-ai-agents-reader/assets/full-page-01.png
+  url: /translation/building-effective-ai-agents-reader/
+
+- title: 构建 Claude 技能完全指南
+  description: 《The Complete Guide to Building Skills for Claude》中英对照阅读版，逐段对照英文原文与中文译文。
+  cover: translation/complete-guide-to-building-skills-for-claude/assets/cover.png
+  url: /translation/complete-guide-to-building-skills-for-claude/
