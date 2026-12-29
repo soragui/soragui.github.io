@@ -8,7 +8,7 @@ comments: true
 
 我是 **{{ site.name }}**。{{ site.description }}
 
-导航上那句是这个站的尺子：未经审视的生活不值得过。写在这里的，是我动手做过、也想过的东西。从 {{ site.posts.last.date | date: "%Y" }} 年留到现在，一共 {{ site.posts.size }} 篇。
+从 {{ site.posts.last.date | date: "%Y" }} 年留到现在，一共写了 {{ site.posts.size }} 篇文章。
 
 {% for cate in site.cates %}
 {% assign info = cate[1] %}
