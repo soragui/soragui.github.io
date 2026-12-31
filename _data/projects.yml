@@ -9,3 +9,8 @@
   description: 独立的中国古典诗词文库，收录 11912 首诗、词、曲、文言文，支持按朝代、作者、类型与关键词检索，附译文、注释、创作背景与赏析。
   cover: assets/images/projects/shicishijie/cover.png
   url: /shicishijie/
+
+- title: 推特喜欢 · 分类浏览
+  description: 把我在 X（@ziwo520）上点赞、收藏的 3677 条帖子导出归档，按内容分为 9 个大类、29 个小类，支持全文搜索、分类筛选、深浅色主题与列表 / 卡片视图，可离线浏览、一键跳回原帖。
+  cover: assets/images/projects/twitter-likes/cover.png
+  url: /my_twitter_like/
