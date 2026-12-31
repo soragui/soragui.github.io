@@ -254,5 +254,9 @@
 {% endif %}
 <script src="{{ site.baseurl }}/assets/js/scroll-top.js"></script>
 
+{% if page.url == "/" or page.url == "/index.html" %}
+<script src="{{ site.baseurl }}/assets/js/home-fireworks.js"></script>
+{% endif %}
+
 </body>
 </html>
